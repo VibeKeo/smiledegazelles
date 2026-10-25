@@ -426,7 +426,7 @@ PAGES["equipage.html"] = page(
             </div>
             <div class="crew-card__body">
               <h2 class="crew-card__name">Stéphanie Falco</h2>
-              <span class="crew-card__role">Cadre supérieur RH</span>
+              <span class="crew-card__role">Cadre supérieur</span>
               <div class="crew-card__meta"><span>49 ans</span><span>co-fondatrice du collectif les Biches</span></div>
               <p class="crew-card__bio">Co-fondatrice du collectif « Les Biches », qui met en avant les femmes artistes, elle est profondément animée par la force du collectif. Bercée dès son plus jeune âge par le ronflement des 4x4 de son père, habitué des rallyes de franchissement, elle allie sérénité et sens de la mécanique.</p>
               <p class="crew-card__bio">Face à l'imprévu, elle apporte la maîtrise, l'énergie et une endurance mentale à toute épreuve, avec une capacité d'analyse qui, dans une épreuve où tout se joue sur la précision du pilotage, n'a rien d'un détail.</p>
@@ -2097,7 +2097,7 @@ INDEX = document(
             <p>Tout est parti d'une conversation et d'un rêve un peu fou : prendre le départ du Rallye Aïcha des Gazelles. Un an plus tard, le rêve est devenu un projet, puis une inscription pour 2027. Notre déclic ? Arrêter d'attendre, oser l'inconnu et passer à l'action.</p>
             <h3 class="split__subtitle">Sandra Aversenq — 53 ans · Chef d'entreprise</h3>
             <p>Alias « Wonder Sandra », entrepreneuse instinctive et structurée. Elle apporte son leadership naturel et sa réactivité face aux crises de terrain.</p>
-            <h3 class="split__subtitle">Stéphanie Falco — 49 ans · Cadre supérieur RH</h3>
+            <h3 class="split__subtitle">Stéphanie Falco — 49 ans · Cadre supérieur</h3>
             <p>Bercée par le ronflement des 4x4 de son père, elle allie sérénité et sens de la mécanique. Face à l'imprévu, elle apporte la maîtrise, l'énergie, et une endurance mentale à toute épreuve.</p>
             <blockquote class="quote">« Deux âmes réunies autour d'un projet associatif ambitieux et unique. Une aventure riche de sens, de rencontres et d'émotions. »</blockquote>
             <ul class="feature-list">

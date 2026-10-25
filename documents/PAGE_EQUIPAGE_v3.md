@@ -33,7 +33,7 @@ Logo officiel logo-team-rag.png à afficher en aplat avec transparence sur le he
 
 ### Stéphanie Falco
 
-**49 ans · Cadre supérieur RH**
+**49 ans · Cadre supérieur**
 
 > Co-fondatrice du collectif « Les Biches », qui met en avant les femmes artistes, elle est profondément animée par la force du collectif. Bercée dès son plus jeune âge par le ronflement des 4x4 de son père, habitué des rallyes de franchissement, elle allie sérénité et sens de la mécanique.  
 >   
